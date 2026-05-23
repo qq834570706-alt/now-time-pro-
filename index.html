@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>现在几点 Pro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card">
+    <div class="icon">🕐</div>
+    <h1>现在几点 <span class="pro">Pro</span></h1>
+    <p class="subtitle">高级时间检测系统已就绪</p>
+
+    <div class="divider"></div>
+
+    <label>录入校准参数</label>
+    <p class="hint">用于获取本机时空参考系</p>
+
+    <div class="input-row">
+      <input type="text" id="timeInput" placeholder="HH:mm" maxlength="5" autocomplete="off">
+    </div>
+
+    <button id="queryBtn" onclick="queryTime()">
+      <span class="btn-icon">⚡</span> 开始获取
+    </button>
+
+    <div id="result" class="result hidden">
+      <div class="result-label">检测结果</div>
+      <div id="resultTime" class="result-time"></div>
+      <div id="resultDetail" class="result-detail"></div>
+    </div>
+
+    <div class="footer">
+      <span class="version">v2.0.26</span>
+      <span class="sep">·</span>
+      <span>高级时间检测引擎</span>
+      <span class="sep">·</span>
+      <span>AI 驱动</span>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
